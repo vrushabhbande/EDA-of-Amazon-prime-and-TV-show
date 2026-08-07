@@ -1,6 +1,9 @@
 Amazon Prime Video is one of the leading global OTT streaming platforms offering a wide variety of content across languages, genres, and countries. Its user base has grown significantly due to its diverse collection of original shows, movies, and exclusive global licenses. With increasing competition in the streaming industry, it becomes essential to analyze viewer preferences, content performance, and genre distribution. By leveraging EDA and visualization tools like Power BI, we can gain valuable insights into content trends, helping platforms make informed production and licensing decisions.
 
-Dataset Details: • Dataset Name: Amazon Prime TV Shows and Movies Dataset • Source: Kaggle (or other open-source streaming dataset repositories) • Description: This dataset contains detailed information about the titles available on Amazon Prime, including type (movie/show), title, release year, IMDb rating, age certification, genres, and more.
+Dataset Details: 
+• Dataset Name: Amazon Prime TV Shows and Movies Dataset 
+• Source: Kaggle (or other open-source streaming dataset repositories) 
+• Description: This dataset contains detailed information about the titles available on Amazon Prime, including type (movie/show), title, release year, IMDb rating, age certification, genres, and more.
 
 Key Attributes:
 1. title – Name of the TV Show or Movie
