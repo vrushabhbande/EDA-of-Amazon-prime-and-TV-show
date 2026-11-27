@@ -25,3 +25,7 @@ Problem Areas to Explore:
 4. Which age certifications dominate the content pool?
 5. What is the average IMDb score and runtime for shows vs movies?
 6. What is the distribution of genres and countries?
+
+## Dashboard View
+<img width="2212" height="1350" alt="Amazon prime movies and TV show dashboard look" src="https://github.com/user-attachments/assets/a0379ad1-5175-46ec-87b0-49837741daed" />
+
