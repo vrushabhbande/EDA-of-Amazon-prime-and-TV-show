@@ -1,5 +1,8 @@
 Amazon Prime Video is one of the leading global OTT streaming platforms offering a wide variety of content across languages, genres, and countries. Its user base has grown significantly due to its diverse collection of original shows, movies, and exclusive global licenses. With increasing competition in the streaming industry, it becomes essential to analyze viewer preferences, content performance, and genre distribution. By leveraging EDA and visualization tools like Power BI, we can gain valuable insights into content trends, helping platforms make informed production and licensing decisions.
 
+## Dashboard View
+<img width="2212" height="1350" alt="Amazon prime movies and TV show dashboard look" src="https://github.com/user-attachments/assets/a0379ad1-5175-46ec-87b0-49837741daed" />
+
 Dataset Details: 
 • Dataset Name: Amazon Prime TV Shows and Movies Dataset 
 • Source: Kaggle (or other open-source streaming dataset repositories) 
@@ -26,6 +29,5 @@ Problem Areas to Explore:
 5. What is the average IMDb score and runtime for shows vs movies?
 6. What is the distribution of genres and countries?
 
-## Dashboard View
-<img width="2212" height="1350" alt="Amazon prime movies and TV show dashboard look" src="https://github.com/user-attachments/assets/a0379ad1-5175-46ec-87b0-49837741daed" />
+
 
